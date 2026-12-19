@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlante della pittura</title>
+<meta name="claude:search" content="Atlante interattivo della storia della pittura occidentale, dal Gotico alla Pop Art. Si esplorano i dipinti su una linea del tempo divisa per movimenti artistici, in una galleria filtrabile, in una mappa delle influenze tra movimenti e con un quiz. Card con immagine, titolo, autore, anno e museo, colori diversi per ogni movimento.">
+<meta name="description" content="Una mappa navigabile della storia della pittura: periodi, movimenti, opere e influenze.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Atlante della pittura</h1>
+    <p id="sottotitolo">Sette secoli di pittura, movimento per movimento</p>
+  </div>
+  <nav class="tabs" aria-label="Viste">
+    <a href="#fiume" data-view="fiume">Fiume del tempo</a>
+    <a href="#galleria" data-view="galleria">Galleria</a>
+    <a href="#influenze" data-view="influenze">Influenze</a>
+    <a href="#quiz" data-view="quiz">Quiz</a>
+  </nav>
+</header>
+
+<main>
+  <!-- FIUME DEL TEMPO -->
+  <section id="v-fiume" class="view" hidden>
+    <div class="bar">
+      <div class="jump" id="jump" aria-label="Vai al periodo"></div>
+      <div class="zoom">
+        <button id="zoomOut" aria-label="Riduci lo zoom">−</button>
+        <span id="zoomLbl">Zoom</span>
+        <button id="zoomIn" aria-label="Aumenta lo zoom">+</button>
+      </div>
+    </div>
+    <p class="hint">Scorri in orizzontale. Ogni fascia colorata è un movimento: clicca il nome per la sua scheda, clicca un dipinto per i dettagli.</p>
+    <div class="river-wrap" id="riverWrap"><div class="river" id="river"></div></div>
+  </section>
+
+  <!-- GALLERIA -->
+  <section id="v-galleria" class="view" hidden>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Cerca titolo, artista, museo, città…" aria-label="Cerca">
+      <select id="fPeriodo" aria-label="Periodo"><option value="">Tutti i periodi</option></select>
+      <select id="fArtista" aria-label="Artista"><option value="">Tutti gli artisti</option></select>
+      <select id="fOrd" aria-label="Ordina">
+        <option value="anno">Ordina per anno</option>
+        <option value="titolo">Ordina per titolo</option>
+        <option value="artista">Ordina per artista</option>
+      </select>
+    </div>
+    <div class="chips" id="chips"></div>
+    <p class="count" id="count"></p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <!-- INFLUENZE -->
+  <section id="v-influenze" class="view" hidden>
+    <p class="hint">Le frecce vanno dal movimento che influenza a quello influenzato. Passa sopra un movimento per evidenziare i suoi legami, cliccalo per la scheda.</p>
+    <div class="graph-wrap" id="graphWrap"><svg id="graph" role="img" aria-label="Grafo delle influenze tra movimenti"></svg></div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="v-quiz" class="view" hidden>
+    <div class="quiz">
+      <div class="quiz-head">
+        <div class="seg" role="radiogroup" aria-label="Tipo di domanda">
+          <button data-mode="movimento" aria-pressed="true">Movimento</button>
+          <button data-mode="artista" aria-pressed="false">Artista</button>
+          <button data-mode="secolo" aria-pressed="false">Secolo</button>
+        </div>
+        <p class="score" id="score">Punti 0 · Serie 0</p>
+      </div>
+      <div class="quiz-body">
+        <figure class="quiz-art" id="quizArt"></figure>
+        <div class="quiz-side">
+          <p class="quiz-q" id="quizQ"></p>
+          <div class="opts" id="opts"></div>
+          <p class="quiz-fb" id="quizFb" aria-live="polite"></p>
+          <button class="primary" id="next" hidden>Prossima opera</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog id="dlg" aria-label="Dettaglio">
+  <button class="close" id="dlgClose" aria-label="Chiudi">×</button>
+  <div id="dlgBody"></div>
+</dialog>
+
+<footer class="foot">
+  <p>Immagini da <a href="https://commons.wikimedia.org">Wikimedia Commons</a> (<a href="https://github.com/blb95/art_explorer/blob/main/images/CREDITS.md">crediti</a>). Le opere di artisti morti da meno di 70 anni compaiono senza immagine, con il link alla voce di Wikipedia. Codice su <a href="https://github.com/blb95/art_explorer">GitHub</a>.</p>
+</footer>
+
+<script src="data/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

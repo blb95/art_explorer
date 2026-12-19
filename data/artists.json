@@ -1,0 +1,572 @@
+{
+ "Albrecht Dürer": {
+  "nascita": 1471,
+  "morte": 1528,
+  "nazionalita": "tedesco"
+ },
+ "Ambrogio Lorenzetti": {
+  "nascita": 1290,
+  "morte": 1348,
+  "nazionalita": "italiano"
+ },
+ "Andrea Mantegna": {
+  "nascita": 1431,
+  "morte": 1506,
+  "nazionalita": "italiano"
+ },
+ "Andrew Wyeth": {
+  "nascita": 1917,
+  "morte": 2009,
+  "nazionalita": "statunitense"
+ },
+ "Andy Warhol": {
+  "nascita": 1928,
+  "morte": 1987,
+  "nazionalita": "statunitense"
+ },
+ "Anonimo": {
+  "nascita": null,
+  "morte": null,
+  "nazionalita": null
+ },
+ "Antoine Watteau": {
+  "nascita": 1684,
+  "morte": 1721,
+  "nazionalita": "francese"
+ },
+ "Arnold Böcklin": {
+  "nascita": 1827,
+  "morte": 1901,
+  "nazionalita": "svizzero"
+ },
+ "Artemisia Gentileschi": {
+  "nascita": 1593,
+  "morte": 1656,
+  "nazionalita": "italiana"
+ },
+ "Beato Angelico": {
+  "nascita": 1395,
+  "morte": 1455,
+  "nazionalita": "italiano"
+ },
+ "Berthe Morisot": {
+  "nascita": 1841,
+  "morte": 1895,
+  "nazionalita": "francese"
+ },
+ "Bronzino": {
+  "nascita": 1503,
+  "morte": 1572,
+  "nazionalita": "italiano"
+ },
+ "Camille Pissarro": {
+  "nascita": 1830,
+  "morte": 1903,
+  "nazionalita": "francese"
+ },
+ "Canaletto": {
+  "nascita": 1697,
+  "morte": 1768,
+  "nazionalita": "italiano"
+ },
+ "Caravaggio": {
+  "nascita": 1571,
+  "morte": 1610,
+  "nazionalita": "italiano"
+ },
+ "Carel Fabritius": {
+  "nascita": 1622,
+  "morte": 1654,
+  "nazionalita": "olandese"
+ },
+ "Carlo Carrà": {
+  "nascita": 1881,
+  "morte": 1966,
+  "nazionalita": "italiano"
+ },
+ "Caspar David Friedrich": {
+  "nascita": 1774,
+  "morte": 1840,
+  "nazionalita": "tedesco"
+ },
+ "Claude Monet": {
+  "nascita": 1840,
+  "morte": 1926,
+  "nazionalita": "francese"
+ },
+ "Dante Gabriel Rossetti": {
+  "nascita": 1828,
+  "morte": 1882,
+  "nazionalita": "inglese"
+ },
+ "David Hockney": {
+  "nascita": 1937,
+  "morte": null,
+  "nazionalita": "inglese"
+ },
+ "Diego Velázquez": {
+  "nascita": 1599,
+  "morte": 1660,
+  "nazionalita": "spagnolo"
+ },
+ "Duccio di Buoninsegna": {
+  "nascita": 1255,
+  "morte": 1319,
+  "nazionalita": "italiano"
+ },
+ "Edgar Degas": {
+  "nascita": 1834,
+  "morte": 1917,
+  "nazionalita": "francese"
+ },
+ "Edvard Munch": {
+  "nascita": 1863,
+  "morte": 1944,
+  "nazionalita": "norvegese"
+ },
+ "Edward Hopper": {
+  "nascita": 1882,
+  "morte": 1967,
+  "nazionalita": "statunitense"
+ },
+ "El Greco": {
+  "nascita": 1541,
+  "morte": 1614,
+  "nazionalita": "greco-spagnolo"
+ },
+ "Ernst Ludwig Kirchner": {
+  "nascita": 1880,
+  "morte": 1938,
+  "nazionalita": "tedesco"
+ },
+ "Eugène Delacroix": {
+  "nascita": 1798,
+  "morte": 1863,
+  "nazionalita": "francese"
+ },
+ "Filippo Lippi": {
+  "nascita": 1406,
+  "morte": 1469,
+  "nazionalita": "italiano"
+ },
+ "Francesco Hayez": {
+  "nascita": 1791,
+  "morte": 1882,
+  "nazionalita": "italiano"
+ },
+ "Francisco Goya": {
+  "nascita": 1746,
+  "morte": 1828,
+  "nazionalita": "spagnolo"
+ },
+ "Frans Hals": {
+  "nascita": 1582,
+  "morte": 1666,
+  "nazionalita": "olandese"
+ },
+ "Franz Marc": {
+  "nascita": 1880,
+  "morte": 1916,
+  "nazionalita": "tedesco"
+ },
+ "Frida Kahlo": {
+  "nascita": 1907,
+  "morte": 1954,
+  "nazionalita": "messicana"
+ },
+ "Gentile da Fabriano": {
+  "nascita": 1370,
+  "morte": 1427,
+  "nazionalita": "italiano"
+ },
+ "Georges Braque": {
+  "nascita": 1882,
+  "morte": 1963,
+  "nazionalita": "francese"
+ },
+ "Georges Seurat": {
+  "nascita": 1859,
+  "morte": 1891,
+  "nazionalita": "francese"
+ },
+ "Giacomo Balla": {
+  "nascita": 1871,
+  "morte": 1958,
+  "nazionalita": "italiano"
+ },
+ "Gino Severini": {
+  "nascita": 1883,
+  "morte": 1966,
+  "nazionalita": "italiano"
+ },
+ "Giorgio de Chirico": {
+  "nascita": 1888,
+  "morte": 1978,
+  "nazionalita": "italiano"
+ },
+ "Giorgione": {
+  "nascita": 1478,
+  "morte": 1510,
+  "nazionalita": "italiano"
+ },
+ "Giotto": {
+  "nascita": 1267,
+  "morte": 1337,
+  "nazionalita": "italiano"
+ },
+ "Giovanni Bellini": {
+  "nascita": 1430,
+  "morte": 1516,
+  "nazionalita": "italiano"
+ },
+ "Giuseppe Arcimboldo": {
+  "nascita": 1526,
+  "morte": 1593,
+  "nazionalita": "italiano"
+ },
+ "Giuseppe Pellizza da Volpedo": {
+  "nascita": 1868,
+  "morte": 1907,
+  "nazionalita": "italiano"
+ },
+ "Grant Wood": {
+  "nascita": 1891,
+  "morte": 1942,
+  "nazionalita": "statunitense"
+ },
+ "Gustav Klimt": {
+  "nascita": 1862,
+  "morte": 1918,
+  "nazionalita": "austriaco"
+ },
+ "Gustave Caillebotte": {
+  "nascita": 1848,
+  "morte": 1894,
+  "nazionalita": "francese"
+ },
+ "Gustave Courbet": {
+  "nascita": 1819,
+  "morte": 1877,
+  "nazionalita": "francese"
+ },
+ "Gustave Moreau": {
+  "nascita": 1826,
+  "morte": 1898,
+  "nazionalita": "francese"
+ },
+ "Hans Holbein il Giovane": {
+  "nascita": 1497,
+  "morte": 1543,
+  "nazionalita": "tedesco"
+ },
+ "Henri Matisse": {
+  "nascita": 1869,
+  "morte": 1954,
+  "nazionalita": "francese"
+ },
+ "Henri Rousseau": {
+  "nascita": 1844,
+  "morte": 1910,
+  "nazionalita": "francese"
+ },
+ "Henri de Toulouse-Lautrec": {
+  "nascita": 1864,
+  "morte": 1901,
+  "nazionalita": "francese"
+ },
+ "Hieronymus Bosch": {
+  "nascita": 1450,
+  "morte": 1516,
+  "nazionalita": "olandese"
+ },
+ "Hugo van der Goes": {
+  "nascita": 1440,
+  "morte": 1482,
+  "nazionalita": "fiammingo"
+ },
+ "Il'ja Repin": {
+  "nascita": 1844,
+  "morte": 1930,
+  "nazionalita": "russo"
+ },
+ "Jackson Pollock": {
+  "nascita": 1912,
+  "morte": 1956,
+  "nazionalita": "statunitense"
+ },
+ "Jacques-Louis David": {
+  "nascita": 1748,
+  "morte": 1825,
+  "nazionalita": "francese"
+ },
+ "James McNeill Whistler": {
+  "nascita": 1834,
+  "morte": 1903,
+  "nazionalita": "statunitense"
+ },
+ "Jan Vermeer": {
+  "nascita": 1632,
+  "morte": 1675,
+  "nazionalita": "olandese"
+ },
+ "Jan van Eyck": {
+  "nascita": 1390,
+  "morte": 1441,
+  "nazionalita": "fiammingo"
+ },
+ "Jean-Auguste-Dominique Ingres": {
+  "nascita": 1780,
+  "morte": 1867,
+  "nazionalita": "francese"
+ },
+ "Jean-François Millet": {
+  "nascita": 1814,
+  "morte": 1875,
+  "nazionalita": "francese"
+ },
+ "Jean-Honoré Fragonard": {
+  "nascita": 1732,
+  "morte": 1806,
+  "nazionalita": "francese"
+ },
+ "Joan Miró": {
+  "nascita": 1893,
+  "morte": 1983,
+  "nazionalita": "spagnolo"
+ },
+ "John Constable": {
+  "nascita": 1776,
+  "morte": 1837,
+  "nazionalita": "inglese"
+ },
+ "John Everett Millais": {
+  "nascita": 1829,
+  "morte": 1896,
+  "nazionalita": "inglese"
+ },
+ "John William Waterhouse": {
+  "nascita": 1849,
+  "morte": 1917,
+  "nazionalita": "inglese"
+ },
+ "Kazimir Malevič": {
+  "nascita": 1879,
+  "morte": 1935,
+  "nazionalita": "russo-ucraino"
+ },
+ "Leonardo da Vinci": {
+  "nascita": 1452,
+  "morte": 1519,
+  "nazionalita": "italiano"
+ },
+ "Mark Rothko": {
+  "nascita": 1903,
+  "morte": 1970,
+  "nazionalita": "statunitense"
+ },
+ "Mary Cassatt": {
+  "nascita": 1844,
+  "morte": 1926,
+  "nazionalita": "statunitense"
+ },
+ "Masaccio": {
+  "nascita": 1401,
+  "morte": 1428,
+  "nazionalita": "italiano"
+ },
+ "Matthias Grünewald": {
+  "nascita": 1470,
+  "morte": 1528,
+  "nazionalita": "tedesco"
+ },
+ "Max Ernst": {
+  "nascita": 1891,
+  "morte": 1976,
+  "nazionalita": "tedesco"
+ },
+ "Michelangelo": {
+  "nascita": 1475,
+  "morte": 1564,
+  "nazionalita": "italiano"
+ },
+ "Nicolas Poussin": {
+  "nascita": 1594,
+  "morte": 1665,
+  "nazionalita": "francese"
+ },
+ "Odilon Redon": {
+  "nascita": 1840,
+  "morte": 1916,
+  "nazionalita": "francese"
+ },
+ "Oskar Kokoschka": {
+  "nascita": 1886,
+  "morte": 1980,
+  "nazionalita": "austriaco"
+ },
+ "Pablo Picasso": {
+  "nascita": 1881,
+  "morte": 1973,
+  "nazionalita": "spagnolo"
+ },
+ "Paolo Uccello": {
+  "nascita": 1397,
+  "morte": 1475,
+  "nazionalita": "italiano"
+ },
+ "Paolo Veronese": {
+  "nascita": 1528,
+  "morte": 1588,
+  "nazionalita": "italiano"
+ },
+ "Parmigianino": {
+  "nascita": 1503,
+  "morte": 1540,
+  "nazionalita": "italiano"
+ },
+ "Paul Cézanne": {
+  "nascita": 1839,
+  "morte": 1906,
+  "nazionalita": "francese"
+ },
+ "Paul Gauguin": {
+  "nascita": 1848,
+  "morte": 1903,
+  "nazionalita": "francese"
+ },
+ "Paul Klee": {
+  "nascita": 1879,
+  "morte": 1940,
+  "nazionalita": "svizzero-tedesco"
+ },
+ "Piero della Francesca": {
+  "nascita": 1412,
+  "morte": 1492,
+  "nazionalita": "italiano"
+ },
+ "Pierre-Auguste Renoir": {
+  "nascita": 1841,
+  "morte": 1919,
+  "nazionalita": "francese"
+ },
+ "Piet Mondrian": {
+  "nascita": 1872,
+  "morte": 1944,
+  "nazionalita": "olandese"
+ },
+ "Pieter Bruegel il Vecchio": {
+  "nascita": 1525,
+  "morte": 1569,
+  "nazionalita": "fiammingo"
+ },
+ "Pieter Paul Rubens": {
+  "nascita": 1577,
+  "morte": 1640,
+  "nazionalita": "fiammingo"
+ },
+ "Pontormo": {
+  "nascita": 1494,
+  "morte": 1557,
+  "nazionalita": "italiano"
+ },
+ "Raffaello": {
+  "nascita": 1483,
+  "morte": 1520,
+  "nazionalita": "italiano"
+ },
+ "Rembrandt": {
+  "nascita": 1606,
+  "morte": 1669,
+  "nazionalita": "olandese"
+ },
+ "René Magritte": {
+  "nascita": 1898,
+  "morte": 1967,
+  "nazionalita": "belga"
+ },
+ "Rogier van der Weyden": {
+  "nascita": 1399,
+  "morte": 1464,
+  "nazionalita": "fiammingo"
+ },
+ "Rosso Fiorentino": {
+  "nascita": 1494,
+  "morte": 1540,
+  "nazionalita": "italiano"
+ },
+ "Roy Lichtenstein": {
+  "nascita": 1923,
+  "morte": 1997,
+  "nazionalita": "statunitense"
+ },
+ "Salvador Dalí": {
+  "nascita": 1904,
+  "morte": 1989,
+  "nazionalita": "spagnolo"
+ },
+ "Sandro Botticelli": {
+  "nascita": 1445,
+  "morte": 1510,
+  "nazionalita": "italiano"
+ },
+ "Silvestro Lega": {
+  "nascita": 1826,
+  "morte": 1895,
+  "nazionalita": "italiano"
+ },
+ "Simone Martini": {
+  "nascita": 1284,
+  "morte": 1344,
+  "nazionalita": "italiano"
+ },
+ "Théodore Géricault": {
+  "nascita": 1791,
+  "morte": 1824,
+  "nazionalita": "francese"
+ },
+ "Tintoretto": {
+  "nascita": 1518,
+  "morte": 1594,
+  "nazionalita": "italiano"
+ },
+ "Tiziano": {
+  "nascita": 1488,
+  "morte": 1576,
+  "nazionalita": "italiano"
+ },
+ "Umberto Boccioni": {
+  "nascita": 1882,
+  "morte": 1916,
+  "nazionalita": "italiano"
+ },
+ "Vasilij Kandinskij": {
+  "nascita": 1866,
+  "morte": 1944,
+  "nazionalita": "russo"
+ },
+ "Vincent van Gogh": {
+  "nascita": 1853,
+  "morte": 1890,
+  "nazionalita": "olandese"
+ },
+ "Willem de Kooning": {
+  "nascita": 1904,
+  "morte": 1997,
+  "nazionalita": "olandese-statunitense"
+ },
+ "William Holman Hunt": {
+  "nascita": 1827,
+  "morte": 1910,
+  "nazionalita": "inglese"
+ },
+ "William Turner": {
+  "nascita": 1775,
+  "morte": 1851,
+  "nazionalita": "inglese"
+ },
+ "Édouard Manet": {
+  "nascita": 1832,
+  "morte": 1883,
+  "nazionalita": "francese"
+ }
+}
